@@ -72,6 +72,15 @@ export type Dictionary = {
     intro: string;
     tagline: string;
   };
+  featuredTanym: {
+    label: string;
+    title: string;
+    description: string;
+    imageAlt: string;
+    open: string;
+    demo: string;
+    status: string;
+  };
   sections: {
     about: string;
     current: string;
@@ -103,6 +112,16 @@ export type Dictionary = {
 };
 
 const en: Dictionary = {
+  featuredTanym: {
+    label: "Featured research project",
+    title: "A platform for remote laboratories",
+    description:
+      "A modular platform for laboratory experiments through the browser. The first prototype combines a Dobot robot and PASCO sensor. Optics, electronics and IoT are the next directions.",
+    imageAlt: "Tanym prototype with a Dobot robot, linear rail and PASCO sensor",
+    open: "Open Tanym",
+    demo: "Explore the demo",
+    status: "Research prototype · In development. The public demo uses model data.",
+  },
   metaTitle: "Bekarys Tuleutayev (bekarysdotme) — ML/LLM Engineer, Robotics, Web3",
   metaDescription:
     "Bekarys Tuleutayev — ML/LLM engineer, robotics, drones, web3. Winner of Google Build with AI 2024, two-time Astana Tech Cup champion, Decentrathon 5 prize winner.",
@@ -380,6 +399,16 @@ const en: Dictionary = {
 };
 
 const ru: Dictionary = {
+  featuredTanym: {
+    label: "Главный исследовательский проект",
+    title: "Платформа дистанционных лабораторий",
+    description:
+      "Модульная платформа для лабораторных экспериментов через браузер. Первый прототип объединяет робота Dobot и датчик PASCO. Дальше — оптика, электроника и интернет вещей.",
+    imageAlt: "Прототип Tanym: робот Dobot, линейная направляющая и датчик PASCO",
+    open: "Открыть Tanym",
+    demo: "Посмотреть демо",
+    status: "Исследовательский прототип · В разработке. В публичном демо — модельные данные.",
+  },
   metaTitle: "Бекарыс Тулеутаев (bekarysdotme) — ML/LLM-инженер, робототехника, web3",
   metaDescription:
     "Бекарыс Тулеутаев — ML/LLM-инженер, робототехника, дроны, web3. Победитель Google Build with AI 2024, двукратный чемпион Astana Tech Cup, призёр Decentrathon 5.",
@@ -657,6 +686,16 @@ const ru: Dictionary = {
 };
 
 const kk: Dictionary = {
+  featuredTanym: {
+    label: "Негізгі ғылыми жоба",
+    title: "Қашықтан басқарылатын зертханалар платформасы",
+    description:
+      "Браузер арқылы зертханалық тәжірибе жасауға арналған модульдік платформа. Алғашқы прототип Dobot роботы мен PASCO датчигін біріктіреді. Келесі бағыттар — оптика, электроника және заттар интернеті.",
+    imageAlt: "Tanym прототипі: Dobot роботы, сызықтық бағыттауыш және PASCO датчигі",
+    open: "Tanym платформасын ашу",
+    demo: "Демоны көру",
+    status: "Зерттеу прототипі · Әзірленуде. Ашық демода модельдік деректер қолданылады.",
+  },
   metaTitle: "Бекарыс Төлеутаев (bekarysdotme) — ML/LLM инженері, робототехника, web3",
   metaDescription:
     "Бекарыс Төлеутаев — ML/LLM инженері, робототехника, дрондар, web3. Google Build with AI 2024 жеңімпазы, екі дүркін Astana Tech Cup чемпионы, Decentrathon 5 жүлдегері.",

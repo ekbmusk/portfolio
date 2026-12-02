@@ -59,6 +59,7 @@ export default function Home() {
     <main className="mx-auto w-full max-w-3xl px-6 py-16 sm:py-24">
       <Header t={t} locale={locale} setLocale={setLocale} />
       <Hero t={t} />
+      <FeaturedTanym t={t} locale={locale} />
       <About t={t} />
       <Current t={t} />
       <Projects t={t} />
@@ -90,6 +91,9 @@ function Header({
       </Link>
       <div className="flex items-center gap-4 sm:gap-6">
         <nav className="hidden sm:flex gap-6 text-muted lowercase">
+          <a href="#tanym" className="text-accent hover:text-foreground transition">
+            Tanym
+          </a>
           <a href="#current" className="hover:text-foreground transition">
             {t.nav.now}
           </a>
@@ -139,7 +143,7 @@ function Header({
 
 function Hero({ t }: { t: Dictionary }) {
   return (
-    <section className="mb-24">
+    <section className="mb-12">
       <p className="font-mono text-sm text-muted mb-6 lowercase">
         <span className="text-accent">●</span> {t.hero.available}
       </p>
@@ -261,6 +265,62 @@ function Hero({ t }: { t: Dictionary }) {
       <h1 className="mt-6 text-2xl sm:text-3xl font-medium tracking-tight text-muted lowercase">
         {t.hero.tagline}
       </h1>
+    </section>
+  );
+}
+
+function FeaturedTanym({ t, locale }: { t: Dictionary; locale: Locale }) {
+  const project = t.featuredTanym;
+
+  return (
+    <section
+      id="tanym"
+      aria-labelledby="tanym-title"
+      className="mb-24 scroll-mt-8 border-l-2 border-accent bg-accent/[0.035] p-6 sm:p-8"
+    >
+      <p className="mb-5 font-mono text-sm text-accent">
+        {project.label}
+      </p>
+      <div className="grid items-center gap-7 sm:grid-cols-[1.15fr_0.85fr]">
+        <div>
+          <h2 id="tanym-title" className="text-5xl font-semibold tracking-tight">
+            Tanym
+          </h2>
+          <p className="mt-3 text-xl leading-snug text-foreground">
+            {project.title}
+          </p>
+          <p className="mt-4 text-base leading-relaxed text-foreground/70">
+            {project.description}
+          </p>
+        </div>
+        <Image
+          src="/tanym-lab.jpg"
+          alt={project.imageAlt}
+          width={1200}
+          height={900}
+          sizes="(max-width: 639px) 100vw, 280px"
+          className="aspect-[4/3] w-full object-cover object-center"
+        />
+      </div>
+      <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <a
+          href="https://tanym-lab-pilot.bekarystalgatovich29.chatgpt.site/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 items-center rounded-md bg-accent px-5 py-3 text-base font-medium text-background transition hover:bg-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+        >
+          {project.open}
+        </a>
+        <a
+          href={`https://tanym-lab-pilot.bekarystalgatovich29.chatgpt.site/admin/?lang=${locale}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 items-center text-base text-foreground underline decoration-muted underline-offset-4 transition hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+        >
+          {project.demo}
+        </a>
+      </div>
+      <p className="mt-5 text-sm leading-relaxed text-muted">{project.status}</p>
     </section>
   );
 }
